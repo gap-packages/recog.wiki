@@ -1,3 +1,3 @@
 Welcome to the recog wiki!
 
-* [Tasks]
+* [[Open Tasks]]
