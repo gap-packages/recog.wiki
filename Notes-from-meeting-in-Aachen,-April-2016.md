@@ -1,3 +1,6 @@
+= THIS PAGE IS WORK IN PROGRESS AND NOT YET COMPLETE
+
+
 Dear friends of recog,
 
 in the first week of April, there was a small meeting in Aachen where the future
