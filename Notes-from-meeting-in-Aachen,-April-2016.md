@@ -1,6 +1,5 @@
 # THIS PAGE IS WORK IN PROGRESS AND NOT YET COMPLETE
 
-
 Dear friends of recog,
 
 in the first week of April, there was a small meeting in Aachen where the future
@@ -10,24 +9,19 @@ of recog was discussed. Present were
 * Max Horn (who wrote these notes)
 * Sergio Siccha (Alice' PhD student)
 
-Our goal was to figure out more about the current state of the GAP
-recog package, and to discuss how the project can continue. During the
-discussions, we were joined by Alice' PhD student Sergio Siccha.
+Our goal was to figure out the current state of the GAP recog package, and to
+discuss how the project can continue. During the discussions, we were joined
+by Alice' PhD student Sergio Siccha.
 
-Below I try to summarize the outcome of our discussion. Our hope is that with
-this email, and some additional activities, we can infuse this currently
-dormant project with some new life, motivating some of you to actively
-contribute.
+Below the outcome of our discussion is summarized, and a long list of open
+tasks is given. Our hope is that with this email, and some additional
+activities, we can infuse this currently dormant project with some new life,
+motivating some of you to actively contribute.
 
-DISCLAIMER: Note that we tried my best to make the information in this document accurate, but
-mistakes happen. You are more than welcome to edit it, and/or to report problems 
-to the issue tracker of the project, or by email to the recog project.
-
-
-
-
-
-
+DISCLAIMER: Note that we tried my best to make the information in this
+document accurate, but mistakes happen. You are more than welcome to edit it,
+and/or to report problems to the issue tracker of the project, or by email to
+the recog project.
 
 
 ## What is there?
@@ -36,9 +30,9 @@ The GAP packages recog and recogbase (from now on collectively referred to as "r
 already implement some important aspects of group recognition, including the following:
 
 * a generic, highly flexible framework for constructive and non-constructive
-  recognition of matrix, permutation and black box groups
-* constructive recognition of SL(n,F_q)
-* non-constructive recognition of classical groups, and many sporadics
+  recognition of matrix, permutation and black box groups;
+* constructive recognition of SL(n,F_q);
+* non-constructive recognition of classical groups, and sporadics;
 * functionality to use the result of a recognition run to perform things
   like membership tests and computing the group size
 
@@ -60,6 +54,7 @@ On the downside, many things are missing, including
 Both of the above lists are certainly incomplete. Indeed, one of the tasks
 on the big TODO list is to identify what exactly is there and what is missing...
 
+
 ## Goals, and how to help
 
 In any case, we strongly believe that "completing" recog is highly important
@@ -71,10 +66,16 @@ But please first refer to the [[How to contribute]] page for some additional
 technical remarks.
 
 
+A critical task here is to improve the documentation for adding new
+recognition methods. This should become as easy as possible, to allow
+people to contribute here without having to understand all of recog
+perfectly.
+
+
 
 ### Improve documentation for users and developers
 
-* The recog manual should cater for both users and developers
+* Goal: The recog manual should cater for both users and developers
   * Users who just want to use it to work with groups, and who
     don't really want to be bothered by all the nitty-gritty details.
   * Developers need to know how everything fits together
@@ -90,7 +91,11 @@ Some specific thoughts:
 
 * During our discussions, it became quite clear that we had quite different views
   of what a "typical" user of recog might want to do. We identified two
-  distinct use cases (and there are probably more):
+  distinct use cases, and there are probably more. We would like to document
+  what people expect from recog, as that helps deciding how to continue
+  development. So please let us know if you have other wishes that are not
+  covered here.
+
   * Max need to recognize millions of matrix groups that are the output of
     some other computation. He needs to perform orbit-stabilizer computations
     with the groups. In order to make these efficient, he needs to be
@@ -167,8 +172,6 @@ Some specific thoughts:
      which are bundled with recog as `examples/example*.g`;
      these show some problem areas.
   * Frank has the tools to generate these and more...
-
-
 
 
 
@@ -342,5 +345,4 @@ trackers for recog and recogbase:
 
 If you are aware of any bugs not reported there, please submit an issue. If
 for some reason you can not or do not want to do this, you can also report
-issue on the recog mailing list <recog@gap-system.org>, or by sending an email
-directly to me at <max.horn@math.uni-giessen.de>
+issue on the [recog mailing list](https://gap-system.org/mailman/listinfo/recog).
