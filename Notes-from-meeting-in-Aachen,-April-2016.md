@@ -41,7 +41,7 @@ On the downside, many things are missing, including
 * constructive recognition of other groups, e.g. 
   - orthogonal groups
   - symplectic groups
-  - exception groups
+  - exceptional groups
 * comprehensive documentation on various aspects.
 * verification, and a framework to implement it (more on that below)
 * better introspection into the result of the recognition. E.g.
@@ -58,7 +58,7 @@ on the big TODO list is to identify what exactly is there and what is missing...
 ## Goals, and how to help
 
 In any case, we strongly believe that "completing" recog is highly important
-for computation group theory.
+for computational group theory.
 
 The following lists describe many open tasks that need to be done.
 If you are interested in helping out with any of them, please do so!
@@ -84,7 +84,7 @@ Some specific thoughts:
 
 #### User documentation:
 * at the start of the manual, describe only the high level commands
-  we think are interesting for "casual| users. Follow this by several illuminating
+  we think are interesting for "casual" users. Follow this by several illuminating
   examples. Chapter 5 of the recogbase manual goes a good
   way towards this goal, but one might argue that it should
   better be inside of the recog manual. Or perhaps in both?
@@ -96,7 +96,7 @@ Some specific thoughts:
   development. So please let us know if you have other wishes that are not
   covered here.
 
-  * Max need to recognize millions of matrix groups that are the output of
+  * Max needs to recognize millions of matrix groups that are the output of
     some other computation. He needs to perform orbit-stabilizer computations
     with the groups. In order to make these efficient, he needs to be
     able to perform membership tests, and compute sizes of groups.
@@ -129,7 +129,7 @@ Some specific thoughts:
 
 * as part of the source:
   * recognition methods should be commented carefully, in particular:
-    * if there are paper dealing with the implemented method, they
+    * if there are papers dealing with the implemented method, they
       should be listed in a source comment
     * a rough high level description in a few words or lines of what
       the algorithm does can also be a tremendous help
@@ -286,7 +286,7 @@ other method was run before)
       * NotYetSuccessful or TemporaryFailure
       * NotYetApplicable or NotYetEnoughInformation
     * check whether we can get rid of "donotrecurse" (obsolete)
-
+  * More generally: we stumbled over function names which started with small letters or which were confusing to us because we wrongly guessed what they would do. Some overall renaming may be sensible.
 * determine status of recog/misc and recog/contrib
   * what does that code do? do we still need it?
 
