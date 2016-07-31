@@ -1,5 +1,3 @@
-# THIS PAGE IS WORK IN PROGRESS AND NOT YET COMPLETE
-
 Dear friends of recog,
 
 in the first week of April, there was a small meeting in Aachen where the future
@@ -18,10 +16,12 @@ tasks is given. Our hope is that with this email, and some additional
 activities, we can infuse this currently dormant project with some new life,
 motivating some of you to actively contribute.
 
-DISCLAIMER: Note that we tried my best to make the information in this
-document accurate, but mistakes happen. You are more than welcome to edit it,
-and/or to report problems to the issue tracker of the project, or by email to
-the recog project.
+DISCLAIMER: This summary was written by me (Max Horn). I tried my best to make
+the information in this document accurate, and to adequately represent what
+was said, but I may have made mistakes. My apologies for sending it out only
+now: This was meant to go out in late April / early May, but I only now (July
+31) realized that I never sent it (when trying to talk to people about it
+Oberwolfach).
 
 
 ## What is there?
@@ -274,19 +274,20 @@ other method was run before)
 
 
 * Some immediate tasks
-  * the following were discovered while reviewing the recog code in Aachen
-  * Max Horn will work on them:
-    * revise meaning the return values for recognition methods:
-      right now they are `true, false, fail, NotApplicable`.
-      It is very easy to get confused about which means what, and indeed,
-      the recog documentation and implementation partially contradict themselves or each other.
-      Better names might be:
-      * Success
-      * NeverApplicable
-      * NotYetSuccessful or TemporaryFailure
-      * NotYetApplicable or NotYetEnoughInformation
-    * check whether we can get rid of "donotrecurse" (obsolete)
-  * More generally: we stumbled over function names which started with small letters or which were confusing to us because we wrongly guessed what they would do. Some overall renaming may be sensible.
+  * revise meaning the return values for recognition methods:
+    right now they are `true, false, fail, NotApplicable`.
+    It is very easy to get confused about which means what, and indeed,
+    the recog documentation and implementation partially contradict themselves or each other.
+    Better names might be:
+    * Success
+    * NeverApplicable
+    * NotYetSuccessful or TemporaryFailure
+    * NotYetApplicable or NotYetEnoughInformation
+  * check whether we can get rid of "donotrecurse" (obsolete)
+  * More generally: we stumbled over function names which started with small
+    letters or which were confusing to us because we wrongly guessed what they
+    would do. Some overall renaming may be sensible.
+  * ...
 * determine status of recog/misc and recog/contrib
   * what does that code do? do we still need it?
 
