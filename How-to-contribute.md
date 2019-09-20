@@ -6,14 +6,13 @@ The recog project needs help with many things, e.g.:
 * improve the documentation
 * etc.
 
-If you have any code changes for recog and recogbase, there are various ways
+If you have any code changes for reco, there are various ways
 to submit them to us:
 
-* Via pull requests submitted to [recog](https://github.com/gap-packages/recog)
-  or [recogbase](https://github.com/gap-packages/recogbase).
+* Via pull requests submitted to [recog](https://github.com/gap-packages/recog).
 * By sending patches to the [recog mailing list](https://mail.gap-system.org/mailman/listinfo/recog).
 * If neither of these is possible or acceptable for you, you
-  can also directly email Max Horn at `FIRSTNAME.LASTNAME [at] math.uni-giessen.de`.
+  can also directly email Max Horn at `FIRSTNAME.LASTNAME [at] uni-siegen.de`.
 
 Please make sure to include a description of what your changes do.
 
