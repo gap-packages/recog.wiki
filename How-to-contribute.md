@@ -11,7 +11,7 @@ to submit them to us:
 
 * Via pull requests submitted to [recog](https://github.com/gap-packages/recog)
   or [recogbase](https://github.com/gap-packages/recogbase).
-* By sending patches to the [recog mailing list](https://gap-system.org/mailman/listinfo/recog).
+* By sending patches to the [recog mailing list](https://mail.gap-system.org/mailman/listinfo/recog).
 * If neither of these is possible or acceptable for you, you
   can also directly email Max Horn at `FIRSTNAME.LASTNAME [at] math.uni-giessen.de`.
 
