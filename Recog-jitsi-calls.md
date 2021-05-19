@@ -1,6 +1,8 @@
 # Agendas
-19th May
+26th May
 - Issue #272 Restructure the docs
+
+19th May
 - MatObj?
 
 Topics for the next recog call:
