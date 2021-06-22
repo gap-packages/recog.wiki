@@ -1,4 +1,9 @@
 # Agendas
+23rd June
+- More people with write access?
+- Sylow subgroups code in `misc/colva`
+- CalcNiceGens #278
+
 26th May
 - Issue #272 Restructure the docs
 
