@@ -3,6 +3,9 @@
 - More people with write access?
 - Sylow subgroups code in `misc/colva`
 - CalcNiceGens #278
+  - split this up into two parts:
+    - NiceGens(ri, gens) stores the nice gens and their SLP
+    - NiceGens(ri) then _only_ evaluates that SLP
 
 26th May
 - Issue #272 Restructure the docs
