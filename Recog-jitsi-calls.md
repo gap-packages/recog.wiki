@@ -5,7 +5,7 @@
 - CalcNiceGens #278
   - split this up into two parts:
     - NiceGens(ri, gens) stores the nice gens and their SLP
-    - NiceGens(ri) then _only_ evaluates that SLP
+    - SLPToNiceGens(ri) then _only_ evaluates that SLP, isn't there already some `slptonice`?
 
 26th May
 - Issue #272 Restructure the docs
