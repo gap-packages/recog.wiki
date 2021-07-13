@@ -1,6 +1,7 @@
 # Agendas
 14th July
 - Classical maximals
+  - What is the book the magma code is based upon?
 
 23rd June
 - More people with write access?
