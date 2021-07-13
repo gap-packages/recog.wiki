@@ -1,4 +1,7 @@
 # Agendas
+14th July
+- Classical maximals
+
 23rd June
 - More people with write access?
 - Sylow subgroups code in `misc/colva`
