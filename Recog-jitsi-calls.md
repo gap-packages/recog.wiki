@@ -1,7 +1,10 @@
 # Agendas
 14th July
 - Classical maximals
+  - Max: should we employ one of the lab course students in Lautern?
   - What is the book the magma code is based upon?
+    - Lucas: First two weeks in October? 
+    - Anna, Daniel: August 23 - 27
 
 23rd June
 - More people with write access?
