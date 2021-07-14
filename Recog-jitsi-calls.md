@@ -3,6 +3,9 @@
 - Classical maximals
   - Max: should we employ one of the lab course students in Lautern?
   - What is the book the magma code is based upon?
+    - The maximal subgroups of the low-dimensional finite classical groups,
+      John Bray, Derek Holt, Colva Roney-Dougal
+  - Sprints:
     - Lucas: First two weeks in October? 
     - Anna, Daniel: August 23 - 27
 
