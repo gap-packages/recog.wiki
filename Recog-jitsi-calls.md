@@ -8,6 +8,8 @@
   - Sprints:
     - Lucas: First two weeks in October? 
     - Anna, Daniel: August 23 - 27
+  - Julian:
+    - structured reading of the book: mini presentation what he has read, discuss this in a small round
 
 23rd June
 - More people with write access?
