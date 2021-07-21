@@ -1,4 +1,10 @@
 # Agendas
+21st July
+- Classical maximals
+  - M. and T. may do a Fachpraktikum
+  - Max will try to buy an electronic version of the book by Colva, Bray and Derek
+  - I asked Claus whether we can get Magma licenses
+
 14th July
 - Classical maximals
   - Max: should we employ one of the lab course students in Lautern?
