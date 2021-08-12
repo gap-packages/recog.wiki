@@ -15,9 +15,11 @@
   - What is the book the magma code is based upon?
     - The maximal subgroups of the low-dimensional finite classical groups,
       John Bray, Derek Holt, Colva Roney-Dougal
-  - Sprints:
-    - Lucas: First two weeks in October? 
-    - Anna, Daniel: August 23 - 27
+  - Sprint August:
+    - Lucas: 
+    - Anna, Daniel: 23 - 27
+    - Sergio: 23 - 26
+    - Maximilian: from 25th, starting at noon
   - Julian:
     - structured reading of the book: mini presentation what he has read, discuss this in a small round
 
