@@ -16,7 +16,7 @@
     - The maximal subgroups of the low-dimensional finite classical groups,
       John Bray, Derek Holt, Colva Roney-Dougal
   - Sprint August:
-    - Lucas: 
+    - Lucas, Max, Julian, Alice: ?
     - Anna, Daniel: 23 - 27
     - Sergio: 23 - 26
     - Maximilian: from 25th, starting at noon
